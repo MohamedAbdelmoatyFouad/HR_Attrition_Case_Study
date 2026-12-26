@@ -124,6 +124,10 @@ and tenure band, plus the size of the prize for removing a point of attrition.
 3. Open `dashboard/HR_Analytics.pbix`, point the connection at your server, refresh.
 4. The what-if parameter **Replacement months** drives every cost figure (default 6).
 
+Every DAX measure in the report, with the expression and the number it should produce, is in
+`dax/measures.md`. The SQL view carries the sanity checks as commented queries, so the numbers
+can be reproduced without opening Power BI.
+
 ---
 
 ## Method notes
