@@ -90,5 +90,6 @@ Avg Cost per Leaver (Driver) = [Avg Cost per Leaver]
 - `DIVIDE` everywhere instead of `/`, so a zero denominator returns blank instead of an error.
 - Nothing is calculated in Power Query: the bands come from the view, the money comes from DAX,
   so the same definitions hold for the SQL checks and the visuals.
-- The satisfaction curve on pages 1 and 3 uses `satisfaction_band` from the view, not a DAX bin,
-  because the band boundaries are a business rule and belong next to the data.
+- The satisfaction curve on page 1 uses `satisfaction_band` from the view, not a DAX bin, because
+  the band boundaries are a business rule and belong next to the data. Page 3 plots the same
+  attrition against the raw 1-10 score, so the band curve can be checked point by point against it.
