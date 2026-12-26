@@ -42,8 +42,8 @@ CREATE TABLE dbo.employees (
     tenure_years          DECIMAL(4,1)   NOT NULL,
     work_mode             NVARCHAR(15)   NOT NULL,
     overtime_hours_month  DECIMAL(4,1)   NULL,
-    job_satisfaction      DECIMAL(4,1)   NULL,
     performance_rating    DECIMAL(3,1)   NULL,
+    job_satisfaction      DECIMAL(4,1)   NULL,
     left_company          NVARCHAR(3)    NOT NULL,  -- Yes / No
     CONSTRAINT FK_employees_companies
         FOREIGN KEY (company_id) REFERENCES dbo.companies (company_id)
@@ -67,8 +67,8 @@ CREATE TABLE dbo.employees_full (
     tenure_years          DECIMAL(4,1)   NOT NULL,
     work_mode             NVARCHAR(15)   NOT NULL,
     overtime_hours_month  DECIMAL(4,1)   NULL,
-    job_satisfaction      DECIMAL(4,1)   NULL,
     performance_rating    DECIMAL(3,1)   NULL,
+    job_satisfaction      DECIMAL(4,1)   NULL,
     left_company          NVARCHAR(3)    NOT NULL,
     company_name          NVARCHAR(100)  NOT NULL,
     industry              NVARCHAR(60)   NOT NULL,
