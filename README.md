@@ -50,7 +50,8 @@ reusable derivations:
 
 ```
 companies (company_id PK)
-    └── employees_full (employee_id PK, company_id FK)
+    ├── employees        (employee_id PK, company_id FK)  -- source extract, loaded but not used by the view
+    └── employees_full   (employee_id PK, company_id FK)
             └── vw_employees   -- adds is_leaver + salary / tenure / satisfaction bands
 ```
 
@@ -119,7 +120,7 @@ and tenure band, plus the size of the prize for removing a point of attrition.
 
 ## Reproduce it
 
-1. Create a database and run `sql/01_tables.sql`, then `sql/02_view.sql`.
+1. Run `sql/01_tables.sql` (it creates the `HR_Analytics` database if it does not exist), then `sql/02_view.sql`.
 2. Load `data/employees.csv`, `data/employees_full.csv` and `data/companies.csv` with `sql/03_load.sql` (or the Import Wizard).
 3. Open `dashboard/hr-attrition-case-study.pbix`, point the connection at your server, refresh.
 4. The what-if parameter **Replacement months** drives every cost figure (default 6).
