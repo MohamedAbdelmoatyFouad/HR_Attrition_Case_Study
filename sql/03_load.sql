@@ -11,10 +11,10 @@ GO
 /* Replace the three paths below with the folder that holds the CSVs.
    BULK INSERT takes a literal path, not a variable. */
 
-/* Order matters: companies first (the FK depends on it) */
-TRUNCATE TABLE dbo.employees_full;
-TRUNCATE TABLE dbo.employees;
-TRUNCATE TABLE dbo.companies;
+/* Order matters: children first, then companies - it is the table the FK points at */
+DELETE FROM dbo.employees_full;
+DELETE FROM dbo.employees;
+DELETE FROM dbo.companies;
 GO
 
 BULK INSERT dbo.companies
