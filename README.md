@@ -121,7 +121,7 @@ and tenure band, plus the size of the prize for removing a point of attrition.
 
 1. Create a database and run `sql/01_tables.sql`, then `sql/02_view.sql`.
 2. Load `data/employees.csv`, `data/employees_full.csv` and `data/companies.csv` with `sql/03_load.sql` (or the Import Wizard).
-3. Open `hr-attrition-case-study.pbix`, point the connection at your server, refresh.
+3. Open `dashboard/hr-attrition-case-study.pbix`, point the connection at your server, refresh.
 4. The what-if parameter **Replacement months** drives every cost figure (default 6).
 
 Every DAX measure in the report, with the expression and the number it should produce, is in
